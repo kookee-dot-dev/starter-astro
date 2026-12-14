@@ -33,7 +33,7 @@ Pages are plain HTML. Only the interactive parts load JavaScript, once the brows
 "What's new" badge in the header, the announcement pill, reactions, the helpful vote, the roadmap's vote buttons, the table of
 contents and help search. The site widget appears after you save its settings in the Kookee
 dashboard (**Site widget → Customize**) and rebuild. Once it shows, it loads its tabs and texts in
-the browser, so later changes to them show within about a minute. The header links to your hosted
+the browser, so later changes to them show within about a minute. It also shows the surveys you launch on the dashboard's **Surveys** page, as a card above its button. The header links to your hosted
 portal when the project has it switched on.
 
 The announcement pill shows the newest announcement a visitor has not dismissed. Dismissals are
@@ -90,7 +90,7 @@ can change the list.
 
 Anyone can copy the key from your pages. With it they can read your published content, add
 reactions, helpful votes and roadmap votes, search the help center, ask the AI assistant and send feedback
-through the widget. It cannot read drafts or change content.
+and survey answers through the widget. It cannot read drafts or change content.
 
 Allowed origins stop other sites' browsers, not scripts, which send no `Origin` header. If the key
 is abused, create a new one, put it in `KOOKEE_API_KEY`, rebuild, and then revoke the old one
